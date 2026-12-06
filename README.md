@@ -4,7 +4,7 @@
 
 A portable Windows controller for the Ulanzi D200X: launch apps and websites, check AI usage, control audio with three knobs, and keep a clock on your desk.
 
-[Explore the website](https://geniuskey.github.io/ulanzi-d200x/) · [Download the Windows app](https://github.com/geniuskey/ulanzi-d200x/raw/refs/heads/main/UlanziLite.exe) · [Contribute](CONTRIBUTING.md)
+[Explore the website](https://pages.euiyun.com/ulanzi-d200x/) · [Download the Windows app](https://github.com/geniuskey/ulanzi-d200x/raw/refs/heads/main/UlanziLite.exe) · [Contribute](CONTRIBUTING.md)
 
 Windows Forms · .NET Framework · Win32 HID · Windows Core Audio. No additional runtime, web server, or driver installation. **0.3.0 preview**. An independent, unofficial project, not affiliated with Ulanzi.
 
